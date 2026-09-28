@@ -1,5 +1,5 @@
 I am a backend-focused Software Engineer specializing in microservices architecture, cloud-native infrastructure, and applied AI. I thrive on building scalable systems, automating deployments, and bridging the gap between software and hardware to solve real-world problems.
-
+<!--
 ---
 ##  " What I know ? "
 
@@ -73,5 +73,6 @@ I am a backend-focused Software Engineer specializing in microservices architect
 ![MongoDB](https://img.shields.io/badge/-MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white)
 
 </details>
+--!>
 
 Additionally now I'm currently learning Linux internal (Kernel internal sys calls ) and WinAPI(Windows NT kernel API calls) and Windows Direx11 graphics programming.
