@@ -74,6 +74,7 @@ I am a backend-focused Software Engineer specializing in microservices architect
 ![MongoDB](https://img.shields.io/badge/-MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white)
 
 </details>
---!>
+
 
 Additionally now I'm currently learning Linux internal (Kernel internal sys calls ) and WinAPI(Windows NT kernel API calls) and Windows Direx11 graphics programming.
+--!>
